@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEMP Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">FEMP Coffee</a>
+            <nav>
+                <ul>
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero-content">
+                <h1>Ласкаво просимо до FEMP Coffee</h1>
+                <p>Ваше ідеальне місце для кави та затишку</p>
+                <p class="author-info">Сайт розроблено: <strong>Дар'я Смола, ФЕМП 5-3з</strong></p>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>Про нас</h2>
+            <p>
+                FEMP Coffee — це не просто кав'ярня, це місце, де кожен гість відчуває себе як вдома. Ми створили затишний простір, де можна насолодитися чашкою ароматної кави, свіжою випічкою та приємною атмосферою. Наша філософія проста: найкращі зерна, професійні бариста та любов до своєї справи.
+            </p>
+        </section>
+
+        <section id="menu" class="container">
+            <h2>Наше Меню</h2>
+            <div id="menu-container">
+                </div>
+            <div class="order-summary">
+                <h3>Ваше замовлення</h3>
+                <p>Загальна сума: <span id="total-price">0</span> грн</p>
+                <div class="order-buttons">
+                    <button id="order-btn">Замовити</button>
+                    <button id="clear-btn">Очистити</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container">
+            <h2>Галерея</h2>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="Інтер'єр кав'ярні">
+                <img src="https://images.unsplash.com/photo-1511920183353-3c1356ce7294?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1587&q=80" alt="Чашка кави">
+                <img src="https://images.unsplash.com/photo-1551024709-8f237c2045b8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="Десерти">
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Наші контакти</h2>
+            <div class="contact-info">
+                <div class="contact-text">
+                    <p><strong>Адреса:</strong> м. Київ, вул. Університетська, 1</p>
+                    <p><strong>Години роботи:</strong> Пн-Пт: 08:00 - 21:00, Сб-Нд: 09:00 - 22:00</p>
+                    <p><strong>Телефон:</strong> +38 (099) 123-45-67</p>
+                </div>
+                <div class="map">
+                    <img src="https://i.stack.imgur.com/3i4hA.png" alt="Карта розташування">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 FEMP Coffee. Усі права захищено.</p>
+            <p>Виконавець: Дар'я Смола, група ФЕМП 5-3з</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
